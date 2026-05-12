@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        fieldset {
+            border: 2px solid;
+            border-bottom: none;
+            width: 400px;
+            height: 300px;
+            margin: auto;
+            margin-top: 80px;
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            justify-content: center;
+            position: relative;
+        }
+    fieldset::after, fieldset::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        height: 2px;
+        width: 30%;
+        background-color: black;
+    }
+    fieldset::before { left: 0; }
+        fieldset::after { right: 0; }
+        button {
+            position: absolute;
+            bottom: -22px;
+            left: 36%;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 25px;
+            padding-right: 25px;
+            background-color: brown;
+            color: white;
+            font-size: 20px;
+            font-weight: 200;
+            border-radius: 80px;
+        }
+        legend {
+            text-align: center;
+            padding-left: 20px;
+            padding-right: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 35px;
+            font-weight: 500;
+        }
+        div {
+            /* border: 2px solid; */
+            height: 250px;
+            width: 300px;   
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            position: relative;
+            left: 45px;
+            bottom: 10px;
+        }
+        select {
+            width: 100%;
+            border: none;
+            border-bottom: 2px solid;
+            font-size: 20px;
+        }
+        #type {
+            padding: 20px;
+        }
+        #location {
+            padding: 20px;
+        }
+     </style>
+</head>
+<body>
+    <fieldset>
+        <legend>I am looking for</legend>
+        <div>
+            <select name="types of wedding designers" id="type">
+                <option value="disabled selected">wedding vendors</option>
+                <option value="wedding venue">wedding venue</option>
+                <option value="wedding planner/coordinator">wedding planner/coordinator</option>
+                <option value="photographer & videographer">photographer & videographer</option>
+                <option value="caterer">caterer</option>
+            </select>
+            <select name="city" id="location">
+                <option value="disabled selected">In city</option>
+                <option value="sanfransisco">sanfransisco</option>
+                <option value="new york">new york</option>
+                <option value="las vegas">las vegas</option>
+                <option value="dallas">dallas</option>
+
+            </select>
+        </div>
+        <button>search</button>
+    </fieldset>
+</body>
+</html>
